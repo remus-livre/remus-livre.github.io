@@ -38,6 +38,8 @@ Depois da ação, transforme as pistas em um relato completo. Use o modelo para 
 
 ## Postagens do Diário
 
+O Diário de Bordo acompanha principalmente as [Experiências](../experiencias/). Uma experiência produz uma ação, uma tentativa ou um protótipo; o Diário guarda as pistas desse processo. As postagens também podem estar relacionadas a uma [Trilha](../trilhas/) ou a um [Projeto Integrador](../projetos/).
+
 {% assign postagens = site.diario | sort: 'date' | reverse %}
 {% if postagens.size > 0 %}
   {% for postagem in postagens %}

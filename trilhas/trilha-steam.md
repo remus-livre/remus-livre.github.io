@@ -32,7 +32,7 @@ A escolha não precisa ser definitiva. Comparar ferramentas também é uma forma
 
 Proponha que o grupo crie uma pequena peça, um padrão rítmico, uma paisagem sonora ou um instrumento simples. Ao longo do processo, observe relações entre tempo, repetição, medida, energia, materialidade e forma.
 
-A [DAW Minimalista — Luthieria Digital](../experiencias/) oferece uma referência para trabalhar timbre, síntese, gravação, edição e controle por sensores.
+A [DAW Minimalista — Estúdio Digital](../experiencias/) oferece uma referência para trabalhar timbre, síntese, gravação, edição e controle por sensores.
 
 ### 4. Compartilhar e refletir
 
