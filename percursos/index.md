@@ -33,6 +33,7 @@ O foco está no processo: o que se pergunta, o que se tenta, o que muda, o que s
 - [Do Objeto Opaco à Interface NIME](../trilhas/trilha-objeto-nime.md) — da investigação de objetos à prototipagem eletrônica.
 - [Do Gesto ao Mecanismo](../trilhas/trilha-do-gesto-ao-mecanismo.md) — corpo, matéria, mecanismo, motor, Arduino e código.
 - [LESONORA](../trilhas/trilha-lesonora.md) — escuta, corpo, matéria, eletrônica, documentação e criação sonora coletiva.
+- [DJ, MC, beatmaking e rádio](dj-mc-beatmaking-radio.md) — escuta, voz, base, sample, performance e transmissão.
 
 ## Percursos de prototipagem e instrumentos
 
