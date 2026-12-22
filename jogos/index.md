@@ -1,65 +1,35 @@
 ---
 layout: default
 title: Jogos
-description: Jogos digitais, jogos musicais, desafios de escuta e experiências lúdicas para Educação Musical e STEAM.
+description: Página de compatibilidade para jogos e experiências lúdicas incorporados à categoria Recursos.
 ---
 
 # Jogos
 
-Jogos, desafios e ambientes de criação para aprender com escuta, decisão, experimentação e colaboração.
+## Jogos como Recursos
 
-Esta seção reúne propostas digitais e analógicas que podem entrar em uma aula, oficina ou trilha do REMUS. O jogo não aparece aqui como distração ou recompensa, mas como uma forma de organizar problemas, escolhas, regras, tentativas e descobertas.
+Jogos, desafios e ambientes de criação continuam publicados, mas deixam de ser uma categoria principal da navegação. No REMUS Livre, **jogo é um tipo de Recurso** que pode entrar em uma aula, oficina ou [Percurso](../percursos/).
 
-## Como ler esta categoria
-
-Nem tudo aqui é um jogo no mesmo sentido. Algumas entradas são jogos educacionais com regras e objetivos definidos. Outras são ambientes de criação, como o Scratch, que permitem construir jogos, histórias, animações e músicas. Também haverá experiências gamificadas: atividades pedagógicas que usam desafios, fases ou missões sem serem jogos completos.
-
-Cada ficha informa faixa etária aproximada, duração, formato, necessidade de internet, possibilidade de criação, licença, acessibilidade, limitações e formas de registro no Diário de Bordo.
+O jogo não aparece apenas como distração ou recompensa. Ele pode organizar problemas, escolhas, regras, tentativas, escuta, colaboração e descobertas.
 
 ## Jogos e ambientes disponíveis
 
-### Jogos digitais e atividades educacionais
-
-- [GCompris](gcompris.md) — suíte livre com mais de cem atividades para crianças, incluindo jogos, memória, lógica, ciências e propostas de descoberta.
-
-### Ambientes de criação
-
-- [Scratch](scratch.md) — ambiente de programação criativa para criar jogos, histórias, animações e projetos sonoros.
-
-### Jogos de escuta e percepção
-
-- [Bingo dos Sons](bingo-dos-sons.md) — reconhecimento, comparação e descrição de sons do ambiente e da criação musical.
-
-### Jogos musicais presenciais
-
-- [Orquestra de Gestos](orquestra-de-gestos.md) — criação coletiva de regras sonoras com corpo, voz, objetos e escuta.
-
-### Jogos analógicos e de baixo custo
-
+- [GCompris](gcompris.md) — suíte livre de atividades educacionais.
+- [Scratch](scratch.md) — ambiente de programação criativa para jogos, histórias, animações e projetos sonoros.
+- [Bingo dos Sons](bingo-dos-sons.md) — reconhecimento e comparação de sons.
+- [Orquestra de Gestos](orquestra-de-gestos.md) — criação coletiva com corpo, voz, objetos e escuta.
 - [Cartas de Ritmo](cartas-de-ritmo.md) — composição coletiva com padrões, pausas e transformações.
+- [O Enigma das Frequências](enigma-das-frequencias.md) — investigação de acústica em três fases.
 
-### Desafios e experiências gamificadas
+Cada ficha pode informar faixa etária, duração, formato, plataformas, necessidade de internet, possibilidade de adaptação, licença, acessibilidade e formas de registro no Diário de Bordo.
 
-- [O Enigma das Frequências](enigma-das-frequencias.md) — investigação de acústica em três fases, com objetos cotidianos e protótipos sonoros.
+## Para escolher um jogo
 
-## Categorias em expansão
-
-A seção continuará recebendo jogos STEAM, propostas de baixa tecnologia e experiências gamificadas desenvolvidas no próprio REMUS.
-
-## Escolher um jogo para a turma
-
-Antes de propor uma atividade, observe o que o jogo pede da turma e o que ele permite que ela faça. Uma atividade pode ser divertida, mas ainda assim limitar a criação, depender de uma conexão estável ou não oferecer alternativas de participação.
-
-Pergunte:
+Observe o que o jogo pede da turma e o que ele permite que ela faça:
 
 - O estudante escolhe, cria e modifica ou apenas responde?
 - A atividade funciona com os equipamentos disponíveis?
-- O professor consegue acompanhar o processo?
 - Há alternativas para diferentes formas de ouvir, ver, tocar e participar?
 - O que pode ser levado do jogo para uma experiência musical presencial?
 
-## Conexões
-
-Os jogos podem ser usados como ponto de partida para as [Experiências](../experiencias/), entrar em uma das [Trilhas](../trilhas/) ou gerar registros no [Diário de Bordo](../diario/).
-
-Para refletir sobre criação, colaboração e experimentação, consulte [Resnick e a Aprendizagem Criativa](../biblioteca/resnick-aprendizagem-criativa.md) e [Papert e o Construcionismo](../biblioteca/papert-construcionismo.md).
+Consulte a categoria [Recursos](../recursos/) para encontrar jogos junto a softwares, instrumentos, materiais, componentes e métodos.

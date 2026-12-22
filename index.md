@@ -13,7 +13,17 @@ title: REMUS Livre
 
 ## 🎯 Nossa Missão
 
-O **REMUS Livre** é um Repositório de Recursos Educacionais Abertos (REA) concebido para apoiar professores, estudantes e pesquisadores na curadoria de tecnologias digitais para o ensino de música. Priorizamos o **Software Livre** e a **Soberania Digital**, compreendendo a técnica não como mera ferramenta, mas como mediação para a autoria e a emancipação.
+O **REMUS Livre é um repositório aberto, idealizado e criado por Nelson Pombo Jr., para organizar e compartilhar recursos, percursos e documentações de Educação Musical.**
+
+É também um Repositório de Recursos Educacionais Abertos (REA) concebido para apoiar professores, estudantes e pesquisadores na curadoria de tecnologias digitais para o ensino de música. Priorizamos o **Software Livre** e a **Soberania Digital**, compreendendo a técnica não como mera ferramenta, mas como mediação para a autoria e a emancipação.
+
+---
+
+## 👥 Equipe, instituições e colaboradores
+
+O REMUS Livre se relaciona com pessoas, grupos e instituições que participam de seus projetos, pesquisas e documentações.
+
+Consulte [Pesquisadores e colaboradores](projetos/pesquisadores-e-colaboradores.md) e [Instituições e financiamento](projetos/instituicoes-e-financiamento.md), dentro de [Projetos Integradores](projetos/).
 
 ---
 
@@ -22,25 +32,30 @@ O **REMUS Livre** é um Repositório de Recursos Educacionais Abertos (REA) conc
 Nossa curadoria é orientada por quatro núcleos epistemológicos:
 
 1. **Pedagogia da Autonomia (Freire):** A tecnologia como espaço de produção de conhecimento e libertação.
-2. **Construcionismo (Papert):** O software como "micromundo" e "objeto para pensar".
-3. **Aprendizagem Criativa (Resnick):** Estruturação através dos 4 Ps (Projetos, Paixão, Pares e Play).
-4. **Individuação Técnica (Simondon):** A superação da "caixa-preta" tecnológica através da compreensão da gênese do objeto técnico.
+2. **Construcionismo (Papert):** O software como “micromundo” e “objeto para pensar”.
+3. **Aprendizagem Criativa (Resnick):** Estruturação através dos 4 Ps: Projetos, Paixão, Pares e Play.
+4. **Individuação Técnica (Simondon):** A superação da “caixa-preta” tecnológica através da compreensão da gênese do objeto técnico.
 
 ---
 
 ## 🧭 Como Navegar
 
-O REMUS Livre está organizado em **quatro camadas complementares**, que se articulam para oferecer uma experiência completa de curadoria, prática e reflexão:
+O REMUS Livre está organizado em camadas complementares, que articulam curadoria, prática, documentação e reflexão:
 
 <div class="home-grid">
 <article class="home-card">
 <h2>📚 <a href="recursos/">Recursos</a></h2>
-<p>Fichas técnicas e pedagógicas de softwares, métodos, instrumentos e materiais para Educação Musical e STEAM.</p>
+<p>Softwares, jogos, instrumentos, interfaces, materiais, componentes, métodos e referências pedagógicas.</p>
 </article>
 
 <article class="home-card">
-<h2>🧪 <a href="experiencias/">Experiências</a></h2>
-<p>Relatos, sequências didáticas e roteiros práticos para experimentar, construir e compartilhar.</p>
+<h2>🧭 <a href="percursos/">Percursos</a></h2>
+<p>Ações, oficinas, sequências, protótipos e processos que antes apareciam como Experiências ou Trilhas.</p>
+</article>
+
+<article class="home-card">
+<h2>🧩 <a href="projetos/">Projetos Integradores</a></h2>
+<p>Projetos amplos que articulam recursos, percursos, pessoas, instituições e documentação.</p>
 </article>
 
 <article class="home-card">
@@ -49,25 +64,23 @@ O REMUS Livre está organizado em **quatro camadas complementares**, que se arti
 </article>
 
 <article class="home-card">
-<h2>🧭 <a href="trilhas/">Trilhas</a></h2>
-<p>Percursos que articulam recursos, experiências e fundamentos em sequências de aprendizagem.</p>
+<h2>📝 <a href="diario/">Diário de Bordo</a></h2>
+<p>Arquivo vivo de registros que acompanha os processos e pode funcionar offline, em papel ou digitalmente.</p>
 </article>
 </div>
 
 <h2 class="home-section-title">O que você pode fazer aqui</h2>
 
-<p>Você pode partir de um recurso, experimentar uma prática, registrar o processo no <a href="diario/">Diário de Bordo</a> e construir uma nova trilha com outras pessoas.</p>
+<p>Você pode partir de um recurso, iniciar ou adaptar um percurso, registrar o processo no <a href="diario/">Diário de Bordo</a> e compartilhar uma documentação que ajude outras pessoas a continuar.</p>
 
 ---
 
 ## 🌱 Sobre este Repositório
 
-O REMUS Livre é um **recurso vivo e colaborativo**: seu conteúdo é dinâmico e está em constante atualização, acompanhando as transformações tecnológicas e as demandas da educação musical contemporânea.
-
-Convidamos professores, estudantes e pesquisadores a **acessar, adaptar e compartilhar** os materiais aqui disponibilizados, exercendo sua **soberania digital** e promovendo a **individuação técnica** através da criação sonora autoral.
+O REMUS Livre é um **recurso vivo, autoral e aberto**: seu conteúdo cresce com a pesquisa, a prática pedagógica e as contribuições que respeitam sua premissa de acesso, adaptação e compartilhamento.
 
 ---
 
-*Este repositório é parte integrante da pesquisa do **NECT** – Núcleo de Estudos e Pesquisas sobre Educação, Comunicação e Tecnologia.*
+*O REMUS mantém relação de pesquisa com o **NECT** – Núcleo de Estudos e Pesquisas sobre Educação, Comunicação e Tecnologia. As relações institucionais específicas são apresentadas em [Projetos Integradores](projetos/).*
 
-*Todo o conteúdo está sob licença **Creative Commons BY-SA 4.0**. Os softwares listados mantêm suas próprias licenças (GPL, MIT, etc.).*
+*Todo o conteúdo está sob licença **Creative Commons BY-SA 4.0**, salvo indicação diferente. Os softwares e materiais listados mantêm suas próprias licenças.*
