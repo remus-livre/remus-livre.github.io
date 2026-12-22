@@ -33,13 +33,13 @@ Produção e edição de áudio, gravação, síntese e construção de timbres.
 
 Ferramentas e práticas para seleção, montagem, improvisação, voz, beat, remix, live set e circulação sonora. Esta subseção aproxima o trabalho de DJ e MC da produção musical, do rádio, do podcast e da investigação tecnológica.
 
-- [Mixxx](https://mixxx.org/features/) – software livre para DJ com decks, loops, hotcues, sampler, efeitos, microfone, gravação e transmissão.
-- [Giada](https://www.giadamusic.com/) – loop machine e sampler livre para DJs, performers e músicos eletrônicos, com suporte a áudio, MIDI e efeitos.
+- [Mixxx](mixxx.md) – software livre para DJ com decks, loops, hotcues, sampler, efeitos, microfone, gravação e transmissão.
+- [Giada](giada.md) – loop machine e sampler livre para DJs, performers e músicos eletrônicos, com suporte a áudio, MIDI e efeitos.
 - [Hydrogen](hydrogen.md) – criação de batidas e padrões rítmicos para bases, performances e produção com MCs.
 - [Ardour](ardour.md) – gravação e mixagem multipista para vozes, beats, entrevistas e sessões ao vivo.
-- [Strudel](https://strudel.cc/) – live coding musical no navegador para criar e transformar padrões rítmicos em tempo real.
+- [Strudel](strudel.md) – live coding musical no navegador para criar e transformar padrões rítmicos em tempo real.
 - [Sonic Pi](sonicpi.md) – live coding de loops, samples, síntese e efeitos, com possibilidades de performance e aprendizagem.
-- [SnapTune](https://getsnaptune.com/autotune-linux) – plugin livre de correção de afinação e processamento vocal em tempo real para Linux.
+- [SnapTune](snaptune.md) – plugin livre de correção de afinação e processamento vocal em tempo real para Linux.
 
 O percurso pode combinar DJ, MC, beatmaker, operador de rádio, programador, entrevistador e responsável pela documentação. O foco não é apenas aprender um software, mas investigar como seleção, voz, ritmo, corpo e território constroem uma situação coletiva de escuta.
 
